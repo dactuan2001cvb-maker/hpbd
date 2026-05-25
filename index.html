@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Đồng Hồ Chúng Ta</title>
+  <title>Happy Birthday</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Great+Vibes&display=swap" rel="stylesheet" />
@@ -243,6 +243,7 @@
       font-size: clamp(48px, 6vw, 94px);
       filter: drop-shadow(0 4px 10px rgba(0,0,0,.22));
       animation: bow-sway 3.4s ease-in-out infinite;
+      z-index: 3;
     }
     @keyframes bow-sway {
       0%,100% { transform: rotate(-6deg) scale(1);    }
@@ -256,6 +257,7 @@
       border-radius: 12px 12px 0 0;
       opacity: .92;
       box-shadow: 0 0 12px rgba(255,220,0,.55);
+      z-index: 1;
     }
 
     /* ── Body ── */
@@ -321,9 +323,11 @@
       font-size: clamp(15px, 1.6vw, 30px);
       color: rgba(155,12,65,.82);
       letter-spacing: .06em;
-      animation: hint-float 2.3s ease-in-out infinite;
+      text-align: center;
+      width: 100%;
+      animation: gift-hint-float 2.3s ease-in-out infinite;
     }
-    @keyframes hint-float {
+    @keyframes gift-hint-float {
       0%,100% { opacity:.82; transform:translateY(0);   }
       50%     { opacity:1;   transform:translateY(-7px); }
     }
